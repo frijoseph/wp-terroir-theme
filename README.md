@@ -14,4 +14,6 @@ Copier le dossier dans `wp-content/themes/terroir` puis activer le thème.
 ## Tests réalisés
 Vérifié sur WordPress (dernière version) avec PHP 8.3 et base SQLite : accueil, archive de projets, projet, page avec shortcode, recherche et 404 sans erreur ni avertissement PHP. Aperçu navigateur sur ordinateur uniquement.
 
+**Aperçu dans le navigateur** : https://frijoseph.github.io/wp-terroir-theme/ (copie statique du site de démonstration ; le thème et l'extension tournent sur un vrai WordPress).
+
 Licence : GPL-2.0-or-later. Auteur : Joseph Fri.

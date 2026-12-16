@@ -1,0 +1,49 @@
+/*
+Theme Name: Terroir
+Theme URI: https://frijoseph.github.io
+Author: Joseph Fri
+Author URI: https://frijoseph.github.io
+Description: Thème institutionnel pour organisations du développement rural et de l'agribusiness : page d'accueil avec bannière et projets, archive de projets, responsive, accessible, léger (sans jQuery). Compatible avec l'extension Terroir Essentials.
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: terroir
+Tags: custom-logo, custom-menu, featured-images, translation-ready, one-column, accessibility-ready
+*/
+:root{--ink:#0a2620;--green:#2fa84f;--lime:#b5dc1b;--sand:#f3efe4;--muted:#5c6b64;--r:18px}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fffefa}
+img{max-width:100%;height:auto}
+a{color:#1a7f3a}
+.wrap{width:min(1120px,92%);margin:0 auto}
+.screen-reader-text{position:absolute;left:-9999px}.screen-reader-text:focus{left:10px;top:10px;background:#fff;padding:.6rem 1rem;z-index:99}
+.site-header{background:#fffefa;border-bottom:1px solid rgba(10,38,32,.1);position:sticky;top:0;z-index:20}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.site-title{font:700 1.4rem Georgia,serif;margin:0}.site-title a{color:var(--ink);text-decoration:none}
+.custom-logo{max-height:52px;width:auto}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.5rem .9rem;border-radius:99px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
+.main-nav a:hover,.main-nav .current-menu-item>a{background:#e3f6e8}
+.nav-toggle{display:none;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:.5rem 1rem;font:inherit;cursor:pointer}
+.hero{background:linear-gradient(120deg,#0a2620,#14513f);color:#fff;padding:clamp(3.5rem,9vw,7rem) 0}
+.hero h1{font:600 clamp(2.2rem,5vw,3.8rem)/1.05 Georgia,serif;margin:0 0 1rem;max-width:18ch}
+.hero p{max-width:56ch;color:#cfe3d9;font-size:1.15rem}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);padding:.85rem 1.6rem;border-radius:99px;font-weight:700;text-decoration:none;margin-top:1rem}
+.btn:hover{filter:brightness(.95)}
+.section{padding:clamp(2.5rem,6vw,4.5rem) 0}.section.alt{background:var(--sand)}
+.section h2{font:600 clamp(1.7rem,3.4vw,2.5rem) Georgia,serif;margin:0 0 1.4rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.card{background:#fff;border:1px solid rgba(10,38,32,.1);border-radius:var(--r);overflow:hidden}
+.card img{display:block;width:100%;height:180px;object-fit:cover}
+.card .in{padding:1.1rem 1.3rem}.card h3{margin:.2rem 0 .4rem;font-size:1.15rem}.card h3 a{color:inherit;text-decoration:none}
+.meta{color:var(--muted);font-size:.85rem}
+.entry{max-width:760px;margin:0 auto}.entry h1{font:600 clamp(1.9rem,4vw,2.8rem)/1.15 Georgia,serif}
+.entry-content :is(h2,h3){font-family:Georgia,serif}
+.pagination{display:flex;gap:.5rem;margin-top:2rem}.pagination .page-numbers{padding:.4rem .9rem;border:1px solid rgba(10,38,32,.2);border-radius:99px;text-decoration:none}.pagination .current{background:var(--ink);color:#fff}
+.site-footer{background:var(--ink);color:#bcd6ca;padding:2.5rem 0;margin-top:2rem}
+.site-footer a{color:var(--lime)}
+.search-form{display:flex;gap:.5rem}.search-form input[type=search]{flex:1;padding:.7rem 1rem;border-radius:99px;border:1px solid rgba(10,38,32,.25)}
+@media(max-width:760px){.nav-toggle{display:block}.main-nav{display:none;width:100%}.main-nav.open{display:block}.site-header .wrap{flex-wrap:wrap}.main-nav ul{flex-direction:column}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .3s,box-shadow .3s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(10,38,32,.4)}}
